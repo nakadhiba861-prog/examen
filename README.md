@@ -1,30 +1,15 @@
-\# Projet Remise 10%
+# Projet Remise 10%
 
-
-
-\## Description
-
+## Description
 Application web permettant de calculer une remise de 10%.
 
+## Auteur
+Nom : Nakad
+Prénom : Hiba
 
-
-\## Auteur
-
-Nom : nakad
-
-Prénom : hiba
-
-
-
-\## Technologies
-
-\- PHP
-
-\- Git
-
-\- GitHub
-
-\- PHPUnit
-
-\- GitHub Actions
-
+## Technologies
+- PHP
+- Git
+- GitHub
+- PHPUnit
+- GitHub Actions
